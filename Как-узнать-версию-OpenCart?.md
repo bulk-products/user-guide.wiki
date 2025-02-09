@@ -5,6 +5,8 @@
 1. Зайдите в административную панель вашего магазина OpenCart.
 2. Прокрутите страницу вниз.
 3. В нижней части страницы, в подвале (footer), вы увидите информацию о текущей версии OpenCart. Обычно эта информация выглядит как "OpenCart x.x.x.x", где "x.x.x.x" — это ваша версия.
+![](https://raw.githubusercontent.com/bulk-products/user-guide/refs/heads/master/images/opencart-version_optimized.webp)
+
 
 ## Способ 2: Через файл `config.php`
 
